@@ -15,6 +15,10 @@ A VR physics playground for Meta Quest 3. Grab weapons, fight robots, and everyt
 - Swords, axes, hammers, knives and a pistol
 - Robots that fight back
 - Crates that break, a zip line, climbing and a shooting range
+- Two maps: the hall and the dry dock
+- A spawn gun that makes crates, weapons and robots
+- A creator camera to record your own videos
+- Playing together with up to 3 people, with a code also from different homes
 - Very strong blood and gore. There is a button to turn it off.
 
 Not for kids: a lot of blood and violence.
